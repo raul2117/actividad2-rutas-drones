@@ -1,1 +1,45 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="760" height="420" viewBox="0 0 760 420"><rect width="100%" height="100%" fill="#fff"/><text x="380" y="30" font-family="Arial" font-size="20" text-anchor="middle" font-weight="bold">Hipervolumen de la frontera de Pareto (2D)</text><path d="M90 80V330H700 M90 267H700 M90 205H700 M90 142H700" fill="none" stroke="#cbd5e1"/><g font-family="Arial" font-size="12" fill="#334155"><text x="75" y="334" text-anchor="end">0</text><text x="75" y="271" text-anchor="end">25</text><text x="75" y="209" text-anchor="end">50</text><text x="75" y="146" text-anchor="end">75</text><text x="170" y="355" text-anchor="middle">10</text><text x="345" y="355" text-anchor="middle">15</text><text x="520" y="355" text-anchor="middle">20</text><text x="690" y="355" text-anchor="middle">25</text><text x="395" y="395" text-anchor="middle">Número de destinos (N)</text></g><polyline points="170,274 345,266 520,174 690,246" fill="none" stroke="#2563eb" stroke-width="3"/><polyline points="170,274 345,239 520,138 690,215" fill="none" stroke="#ea580c" stroke-width="3"/><polyline points="170,274 345,239 520,113 690,215" fill="none" stroke="#16a34a" stroke-width="3"/><g fill="#2563eb"><circle cx="170" cy="274" r="5"/><circle cx="345" cy="266" r="5"/><circle cx="520" cy="174" r="5"/><circle cx="690" cy="246" r="5"/></g><g fill="#ea580c"><circle cx="170" cy="274" r="5"/><circle cx="345" cy="239" r="5"/><circle cx="520" cy="138" r="5"/><circle cx="690" cy="215" r="5"/></g><g fill="#16a34a"><circle cx="170" cy="274" r="5"/><circle cx="345" cy="239" r="5"/><circle cx="520" cy="113" r="5"/><circle cx="690" cy="215" r="5"/></g><g font-family="Arial" font-size="12"><text x="100" y="30" fill="#2563eb">B&amp;B</text><text x="170" y="30" fill="#ea580c">Geométrica</text><text x="280" y="30" fill="#16a34a">Recocido simulado</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="420" viewBox="0 0 760 420">
+<rect width="100%" height="100%" fill="white"/>
+<text x="380.0" y="28" font-family="Arial" font-size="19" text-anchor="middle" font-weight="bold">Hipervolumen de la frontera de Pareto (2D)</text>
+<line x1="85" y1="55.0" x2="730" y2="55.0" stroke="#d1d5db"/>
+<text x="75" y="59.0" font-family="Arial" font-size="11" text-anchor="end">99.8</text>
+<line x1="85" y1="126.2" x2="730" y2="126.2" stroke="#d1d5db"/>
+<text x="75" y="130.2" font-family="Arial" font-size="11" text-anchor="end">74.9</text>
+<line x1="85" y1="197.5" x2="730" y2="197.5" stroke="#d1d5db"/>
+<text x="75" y="201.5" font-family="Arial" font-size="11" text-anchor="end">49.9</text>
+<line x1="85" y1="268.8" x2="730" y2="268.8" stroke="#d1d5db"/>
+<text x="75" y="272.8" font-family="Arial" font-size="11" text-anchor="end">25</text>
+<line x1="85" y1="340.0" x2="730" y2="340.0" stroke="#d1d5db"/>
+<text x="75" y="344.0" font-family="Arial" font-size="11" text-anchor="end">0</text>
+<line x1="85.0" y1="55" x2="85.0" y2="340" stroke="#e5e7eb"/>
+<text x="85.0" y="362" font-family="Arial" font-size="12" text-anchor="middle">10</text>
+<line x1="300.0" y1="55" x2="300.0" y2="340" stroke="#e5e7eb"/>
+<text x="300.0" y="362" font-family="Arial" font-size="12" text-anchor="middle">15</text>
+<line x1="515.0" y1="55" x2="515.0" y2="340" stroke="#e5e7eb"/>
+<text x="515.0" y="362" font-family="Arial" font-size="12" text-anchor="middle">20</text>
+<line x1="730.0" y1="55" x2="730.0" y2="340" stroke="#e5e7eb"/>
+<text x="730.0" y="362" font-family="Arial" font-size="12" text-anchor="middle">25</text>
+<polyline points="85.00,276.53 300.00,266.82 515.00,161.12 730.00,243.80" fill="none" stroke="#2563eb" stroke-width="3"/>
+<circle cx="85.00" cy="276.53" r="5" fill="#2563eb"/>
+<circle cx="300.00" cy="266.82" r="5" fill="#2563eb"/>
+<circle cx="515.00" cy="161.12" r="5" fill="#2563eb"/>
+<circle cx="730.00" cy="243.80" r="5" fill="#2563eb"/>
+<polyline points="85.00,276.53 300.00,235.91 515.00,120.84 730.00,208.73" fill="none" stroke="#ea580c" stroke-width="3"/>
+<circle cx="85.00" cy="276.53" r="5" fill="#ea580c"/>
+<circle cx="300.00" cy="235.91" r="5" fill="#ea580c"/>
+<circle cx="515.00" cy="120.84" r="5" fill="#ea580c"/>
+<circle cx="730.00" cy="208.73" r="5" fill="#ea580c"/>
+<polyline points="85.00,276.53 300.00,235.91 515.00,92.17 730.00,208.73" fill="none" stroke="#16a34a" stroke-width="3"/>
+<circle cx="85.00" cy="276.53" r="5" fill="#16a34a"/>
+<circle cx="300.00" cy="235.91" r="5" fill="#16a34a"/>
+<circle cx="515.00" cy="92.17" r="5" fill="#16a34a"/>
+<circle cx="730.00" cy="208.73" r="5" fill="#16a34a"/>
+<text x="380.0" y="402" font-family="Arial" font-size="13" text-anchor="middle">Número de destinos (N)</text>
+<text x="19" y="210.0" transform="rotate(-90 19 210.0)" font-family="Arial" font-size="13" text-anchor="middle">Hipervolumen</text>
+<line x1="85" y1="370" x2="107" y2="370" stroke="#2563eb" stroke-width="3"/>
+<text x="114" y="374" font-family="Arial" font-size="11">B&amp;B</text>
+<line x1="265" y1="370" x2="287" y2="370" stroke="#ea580c" stroke-width="3"/>
+<text x="294" y="374" font-family="Arial" font-size="11">Geométrica</text>
+<line x1="445" y1="370" x2="467" y2="370" stroke="#16a34a" stroke-width="3"/>
+<text x="474" y="374" font-family="Arial" font-size="11">Recocido simulado</text>
+</svg>

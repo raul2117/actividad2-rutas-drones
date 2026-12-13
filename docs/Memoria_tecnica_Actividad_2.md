@@ -73,4 +73,4 @@ La actividad permite observar el compromiso entre exactitud, rapidez y exploraci
 
 Como trabajo futuro se propone ampliar el grafo de visibilidad con vértices auxiliares, incorporar restricciones de autonomía por tramo y carga, aumentar las réplicas y ajustar los parámetros con una validación independiente. Así se obtendría una comparación más sólida y cercana a un escenario urbano real.
 
-**Reproducibilidad:** el código fuente, las instancias, los resultados, las gráficas y esta memoria técnica editable se publican en este repositorio.
+**Reproducibilidad:** el código fuente, las cuatro instancias JSON, los resultados experimentales, las gráficas y esta memoria técnica se publican en el repositorio público [raul2117/actividad2-rutas-drones](https://github.com/raul2117/actividad2-rutas-drones).
